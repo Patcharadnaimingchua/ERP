@@ -2,10 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:fl_chart/fl_chart.dart';
 
-void main() {
-  runApp(CoconutBarApp());
-}
-
 class CoconutBarApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
